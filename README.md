@@ -1,50 +1,109 @@
-<!-- Introduction -->
-<h1 align="center">Hey... <img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif" width="29">,I'm  Ashutosh Kumar Giri </h1>
-<h2 align="center">A  Devloper from India </h2>
+<div align="center">
 
-<p>I'm a passionate self-taught Full Stack Web Developer from India, specializing in MERN (MongoDB, Express.js, React.js, Node.js) stack development. I enjoy building scalable and interactive web applications that solve real-world problems.</p>
-- 🌱 I'm currently honing my skills in Data Structures and Algorithms and pursuing my B.Tech prefinal year studies.
-<br/>
-- 👯 I’m open to collaborating on MERN stack projects and open-source initiatives.
-<br/>
-- 💬 Let's discuss web development, MERN stack, or anything tech-related.
+<img src="./assets/hero.svg" width="100%" alt="Ashutosh Kumar Giri, Full Stack Developer: Java, Spring Boot and AI" />
 
-<hr/>
- 
-<!-- Technologies and Tools -->
-### ⚡ Technologies & Tools:
-<img align="left" alt="JavaScript" src="https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=ffffff" />
-<img align="left" alt="Node.js" src="https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=ffffff" />
-<img align="left" alt="React.js" src="https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=ffffff" />
-<img align="left" alt="MongoDB" src="https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=ffffff" />
-<img align="left" alt="Express.js" src="https://img.shields.io/badge/-Express.js-000000?style=flat-square&logo=express&logoColor=ffffff" />
-<img align="left" alt="HTML5" src="https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=ffffff" />
-<img align="left" alt="CSS3" src="https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=ffffff" />
-<img align="left" alt="Bootstrap" src="https://img.shields.io/badge/-Bootstrap-563D7C?style=flat-square&logo=bootstrap&logoColor=ffffff" />
+<br/><br/>
 
-<br />
-<br />
-<hr/>
-<!-- GitHub Stats for JavaScript -->
-<img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ashutosh-1012&langs_count=5&theme=dark" alt="Top Languages">
+<a href="https://www.linkedin.com/in/ashutoshakg/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="mailto:ashutoshgirics@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://leetcode.com/Ashutosh_1012/"><img src="https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<img src="https://komarev.com/ghpvc/?username=Ashutosh-1012&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
 
+</div>
 
+<img src="./assets/divider.svg" width="100%" alt="" />
 
-<hr/>
+## 👨‍💻 About Me
 
-<!-- Fun Fact -->
-### ⚡ Fun Fact:
+I'm a **Software Engineer at HCLTech** with a backend-first foundation in **Java 21, Spring Boot and microservices**, and I build the **React + TypeScript** interfaces on top. I like putting LLMs, RAG pipelines and automation into secure, tested, cloud-native systems.
 
-I believe the best code is written with a cup of coffee in hand ☕️
-<hr/>
+```java
+record Developer(String name, String role, List<String> focus) {}
 
-## 📈 Stats
-<p align="center">
-	
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Ashutosh-1012&show_icons=true&theme=tokyonight" />
-  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=Ashutosh-1012&theme=tokyonight" />
-</p>
-<hr/>
+var me = new Developer(
+    "Ashutosh Kumar Giri",
+    "Software Engineer @ HCLTech",
+    List.of("Backend systems", "Microservices", "Agentic AI", "RAG")
+);
+```
 
-![Profile Views](https://komarev.com/ghpvc/?username=Ashutosh-1012&color=blueviolet)
+## 🚀 Featured Projects
 
+### 🛰️ AI-Powered Multi-Tenant LLM Gateway with Real-Time Incident Intelligence
+
+<img src="./assets/architecture.svg" width="100%" alt="React dashboard, Spring Boot gateway, LLM providers, Redis and pgvector, Kafka events and an AI incident analyzer" />
+
+- 🔀 Unified REST/SSE APIs with provider failover, semantic caching and Redis rate limiting
+- 🚨 Kafka pipeline that detects cost spikes, latency jumps, error bursts and abusive tenants
+- 🤖 AI analyzer that recalls similar past incidents and suggests root causes and fixes
+- 🔐 JWT/API-key auth, RBAC, PII redaction and prompt-injection detection
+- 📊 Docker and Kubernetes deployment, with Prometheus, Grafana, Testcontainers and k6
+
+### 🛒 E-Commerce Backend System
+
+- 📦 Layered REST APIs for catalog, cart and orders, secured with JWT
+- ⚡ Redis caching for hot products and Kafka-based async order processing
+- 🧰 `Java` `Spring Boot` `MySQL` `Redis` `Kafka` `Docker`
+
+## 💼 Experience
+
+**Software Engineer · HCLTech** *(Aug 2025 – Present)*
+- Developing an Agentic AI framework in the R&D team: workflow orchestration, tool integration and automation
+- Building Spring Boot services and REST APIs with Spring Data JPA
+- Joining architecture reviews, technology evaluations and proofs of concept
+
+**Academic Trainee · HCLTech** *(Mar 2025 – Jul 2025)*
+- Trained in Java, Spring Boot, microservices, API design and clean code
+
+🎓 **B.Tech, Computer Science** · KIET Group of Institutions, Ghaziabad *(2021 – 2025)*
+
+## ⚡ Tech Arsenal
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,spring,python,react,ts,postgres,mysql,mongodb,redis,kafka,docker,kubernetes,prometheus,grafana,git,githubactions,linux&perline=9" alt="Tech stack icons" />
+
+</div>
+
+| Area | Tools |
+|---|---|
+| ☕ **Backend** | Java 21 · Spring Boot · Spring Security · Spring Data JPA · Hibernate · Microservices · REST |
+| 🤖 **AI** | Spring AI · RAG · pgvector · Agentic AI |
+| 🎨 **Frontend** | React · TypeScript |
+| 🗄️ **Data & Messaging** | PostgreSQL · MySQL · MongoDB · Redis · Kafka |
+| 🚢 **DevOps & Testing** | Docker · Kubernetes · GitHub Actions · CI/CD · Linux · JUnit · Mockito |
+
+## 🏆 Achievements
+
+- 🧩 **800+** DSA problems solved across coding platforms
+- 🥇 CodeChef **Rank 171** in Starters 109
+- 🥈 CodeChef **Rank 350** in Starters 124
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## 📈 GitHub Analytics
+
+<div align="center">
+
+<img height="180" src="./profile/stats.svg" alt="GitHub stats" />
+<img height="180" src="./profile/top-langs.svg" alt="Top languages" />
+
+<img src="https://streak-stats.demolab.com/?user=Ashutosh-1012&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+
+### 🐍 My contributions, being eaten live
+
+<img src="./profile/snake.svg" width="100%" alt="Snake animation over my contribution graph" />
+
+</div>
+
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## 🤝 Let's Connect
+
+<div align="center">
+
+**Talk to me about Java, distributed systems or building with LLMs.**
+
+<a href="https://www.linkedin.com/in/ashutoshakg/">LinkedIn</a> · <a href="mailto:ashutoshgirics@gmail.com">Email</a> · <a href="https://leetcode.com/Ashutosh_1012/">LeetCode</a>
+
+</div>
